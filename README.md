@@ -56,8 +56,8 @@ With a strong foundation in Signal & Image Processing joined with hands-on exper
 ## 📊 My GitHub Insights
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ABDALLAH-XX&show_icons=true&theme=calm&include_all_commits=true" alt="Abdallah's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABDALLAH-XX&layout=compact&theme=calm" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ABDALLAH-XX&show_icons=true&theme=calm&include_all_commits=true" alt="Abdallah's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ABDALLAH-XX&layout=compact&theme=calm" alt="Top Languages" width="48%" />
 </p>
 
 ---
