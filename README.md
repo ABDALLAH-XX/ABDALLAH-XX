@@ -6,38 +6,6 @@ With a strong foundation in Signal & Image Processing joined with hands-on exper
 
 ---
 
-## 🚀 Featured Projects
-
-### 🛠️ [Edge Vision Pipeline](https://github.com/ABDALLAH-XX/Edge_Vision_Pipeline)
-**Multi-container, real-time AI inference pipeline optimized for resource-constrained architectures.**
-* **What it does:** Captures live webcam feeds, runs highly optimized object detection on CPU, and streams real-time data to a dynamic web dashboard.
-* **The Optimization:** Quantized a YOLOv8 architecture to **INT8 precision using OpenVINO**, fine-tuned CPU thread locks, and downsampled input resolution.
-* **The Result:** Boosted frame rates from **4 FPS to 17+ FPS** (a **+270% performance gain**) on standard CPU, decoupling backend processing from client-side UI rendering.
-* **Stack:** `FastAPI`, `Python`, `OpenVINO`, `YOLOv8`, `OpenCV`, `React`, `Vite`, `Docker Compose`
-
-### 🚊 [Rail LiDAR Segmentation](https://github.com/ABDALLAH-XX/Rail_Lidar_Segmentation)
-**Automated catenary infrastructure extraction from massive point cloud data (`.laz`).**
-* **What it does:** Processes real-world spatial data from SNCF (French National Railways) and MÁV (Hungarian State Railways) to isolate thin poles and A-frame structures.
-* **The Math:** Developed specialized 3D geometric filters focusing on spatial density, strict verticality, and linearity profiles using Point Cloud Library.
-* **The Result:** Achieved a **100% recall rate** across 54 critical target poles scattered across 16 highly fragmented urban point clouds.
-* **Stack:** `C++ (Modern)`, `PCL (Point Cloud Library)`, `3D Geometry`
-
-### 🚗 [Perception KITTI - Multimodal 3D Reconstruction](https://github.com/ABDALLAH-XX/3D_Reconstruction)
-**Quantitative comparative study of three distinct spatial mapping approaches on the KITTI Dataset.**
-* **What it does:** Evaluated and benchmarked LiDAR-Camera hardware fusion, traditional Stereo block-matching (SGBM), and Monocular Depth Estimation.
-* **The Engineering:** Implemented isotropic normalization, computed median-ratio scaling alignments to recover metric depth from deep models, and performed rigorous RMSE analysis.
-* **Stack:** `Python`, `Open3D`, `PyTorch (Depth Anything V2)`, `OpenCV`, `NumPy`
-
-### 🤖 [Autonomous Line Follower - PID & Sensor Fusion](https://github.com/ABDALLAH-XX/Line_Follower)
-**An OOP C++ autonomous robot architecture using a finely-tuned PID controller and sensor fusion.**
-* **What it does:** Controls a differential-drive robot to track a high-speed trajectory in the Webots simulator, using a camera and telemetry sensors.
-* **The Control Loop:** Implemented a custom **PID Controller** from scratch featuring a *Zero-Crossing Integral Reset* to eliminate windup and overshoot during sharp turns.
-* **The Math:** Integrated a **Complementary Filter** to fuse noisy visual centroid data (from OpenCV) with raw odometry and gyroscopic telemetry, ensuring a smooth and resilient state estimation.
-* **The Result:** Achieved a **99.94% reliability rate** at high tracking speeds, quantified through continuous tracking error analysis (IAE/ISE metrics).
-* **Stack:** `C++ (Modern)`, `OpenCV`, `Webots Simulator`, `PID Control`, `Signal Filtering`
-
----
-
 ## 🛠️ Technical Toolbox
 
 ### 💻 Languages & Core Dev
