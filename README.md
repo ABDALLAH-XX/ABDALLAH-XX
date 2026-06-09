@@ -15,11 +15,16 @@ With a strong foundation in Signal & Image Processing joined with hands-on exper
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-### 🧠 Computer Vision & Robotics
+### 🧠 Computer Vision, 3D & Robotics
 ![ROS2](https://img.shields.io/badge/ros2-%230A0A0A.svg?style=for-the-badge&logo=ros&logoColor=white)
+![PCL](https://img.shields.io/badge/PCL-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Open3D](https://img.shields.io/badge/Open3D-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Gazebo](https://img.shields.io/badge/Gazebo-%23FF7518.svg?style=for-the-badge&logo=gazebo&logoColor=white)
+![Webots](https://img.shields.io/badge/Webots-%23007ACC.svg?style=for-the-badge&logo=webots&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=keras&logoColor=white)
 
 ### 🌐 Infrastructure & Fullstack
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
