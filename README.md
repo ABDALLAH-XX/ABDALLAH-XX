@@ -33,18 +33,3 @@ With a strong foundation in Signal & Image Processing joined with hands-on exper
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
 ---
-
-## 📊 My GitHub Insights
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ABDALLAH-XX&show_icons=true&theme=calm&include_all_commits=true" alt="Abdallah's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ABDALLAH-XX&layout=compact&theme=calm" alt="Top Languages" width="48%" />
-</p>
-
----
-
-## 📬 Connect With Me
-
-* 💼 **LinkedIn:** [linkedin.com/in/abdallah-hafidhou](https://linkedin.com/in/abdallah-hafidhou)
-* 📧 **Email:** [abdallahhafidhou@hotmail.com](mailto:abdallahhafidhou@hotmail.com)
-* 📍 **Location:** Marseille, France (Open to relocation / Remote)
