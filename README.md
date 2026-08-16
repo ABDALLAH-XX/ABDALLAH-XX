@@ -26,6 +26,12 @@ With a strong foundation in Signal & Image Processing joined with hands-on exper
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=keras&logoColor=white)
 
+### 🔌 Embedded Systems & Hardware
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![Microchip](https://img.shields.io/badge/PIC18F-00518A?style=for-the-badge&logo=microchip&logoColor=white)
+![Intel Quartus](https://img.shields.io/badge/Quartus_Altera-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+
 ### 🌐 Infrastructure & Fullstack
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
